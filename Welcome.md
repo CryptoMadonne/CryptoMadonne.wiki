@@ -1,1 +1,0 @@
-![CryptoMADONNE Banner](http://cryptomadonne.com/wp-content/uploads/2022/05/PROVA-2-BANNEoi.png)
