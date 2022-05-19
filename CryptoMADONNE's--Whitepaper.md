@@ -16,7 +16,7 @@ digitale.
 Il nostro scopo è quello di costruire insieme alla community (Holy Club) un progetto di Crypto Art che abbia un fine, oltre che 
 artistico ed economico, anche sociale e filosofico.
 
-## MANIFESTO
+[CryptoMADONNE's Manifesto](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Manifesto)
 
 _Crediamo nell’Arte come mezzo, come simbolo e come valore._
 
@@ -168,7 +168,7 @@ progetti collaterali di natura sociale e filantropica. La blockchain, che per su
 
 Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a partecipare attivamente a iniziative benefiche in quanto, parte dei ricavati della vendita, saranno devoluti ad Associazioni che si occupano della tutela della Donna o del restauro e della conservazione delle opere d’Arte contenute agli Uffizi. In questo modo community e i collectibles vengono ad essere infine due facce di una stessa medaglia rappresentante una nuova epoca per l’Arte e la percezione di essa nel mondo.
 
-## ROADMAP
+[CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
 
 1. CREAZIONE DELLA COLLEZIONE 
 
