@@ -175,10 +175,9 @@ Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a parte
 1. CREAZIONE DELLA COLLEZIONE
 
 
-2 . APERTURA WHITE LIST: **CryptoMadonne Holy Club** prevede un numero massimo di accesso alla whitelist di massimo 350 persone di cui: 100 
+2. APERTURA WHITE LIST: **CryptoMadonne Holy Club** prevede un numero massimo di accesso alla whitelist di massimo 350 persone di cui: 100 
 riservati allo Staff (che distribuirà meritocraticamente alle persone che per prime hanno creduto nel progetto attraverso supporto e 
-investimenti), **250 posti** saranno assegnati in modo automatico sul 
-nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale. Ogni wallet potrà mintare max 3 CryptoMadonne.
+investimenti), **250 posti** saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale. Ogni wallet potrà mintare max 3 CryptoMadonne.
 
 
 3. EVENTO ESCLUSIVO: Una volta chiusa la fase di presale verrà creato un evento/party esclusivo al quale potranno avere accesso solo coloro che hanno comprato le **CryptoMADONNE** in White List.
@@ -188,25 +187,22 @@ nostro server Discord in seguito al raggiungimento di alcuni requisiti specifica
 beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subito abusi.
 
 
-5. CREAZIONE DEL MERCHANDISING: Al raggiungimento del** 60% delle **
-**vendite** verrà sbloccato il merchandisig: a tutti gli owners della 
-community che hanno diffuso il verbo delle **CryptoMADONNE** verrà regalata una maglietta a tiratura limitata.
+5. CREAZIONE DEL MERCHANDISING: Al raggiungimento del ** 60% delle vendite** verrà sbloccato il merchandisig: a tutti gli owners della community che hanno diffuso il verbo delle **CryptoMADONNE** verrà regalata una maglietta a tiratura limitata.
 
 
 6. CREAZIONE DEL TEMPIO: Raggiunto l’**80% delle vendite** verrà sbloccato IL TEMPIO.IL TEMPIO è la galleria che ospiterà le opere della nostra factory di artisti nel metaverso. Ulteriore donazione di 200.000€ ad un ente benefico a tutela delle donne.
 
 
-7. FASE FINALE: Una volta venduta tutta la collezione, l’artista pubblicherà altre **20 opere** a tema che verranno messe all’asta e 
-vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
-      
-          1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno 
-          battute all’asta 10 opere. Conclusa l’asta ci sarà un party.
-          Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
+7. FASE FINALE: Una volta venduta tutta la collezione, l’artista pubblicherà altre **20 opere** a tema che verranno messe all’asta e vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
+ 
+           1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno 
+           battute all’asta 10 opere. Conclusa l’asta ci sarà un party.
+           Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
 
-          2 - Evento esclusivo digitale: Evento esclusivo nel quale 
-          verranno battute all’asta 10 opere. Conclusa l’asta ci sarà     
-          un party conclusivo nel metaverso. Il 50% del ricavato 
-          dell’asta sarà devoluto agli Uffizi.  
+           2 - Evento esclusivo digitale: Evento esclusivo nel quale 
+           verranno battute all’asta 10 opere. Conclusa l’asta ci sarà     
+           un party conclusivo nel metaverso. Il 50% del ricavato 
+           dell’asta sarà devoluto agli Uffizi.  
 
 ## SUPPLY
 
