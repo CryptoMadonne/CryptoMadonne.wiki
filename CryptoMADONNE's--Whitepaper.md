@@ -1,7 +1,7 @@
 # CryptoMADONNE's WHITEPAPER
 
 
-## INTRODUZIONE
+## 1. INTRODUZIONE
 
 **CryptoMADONNE Holy Club** è un progetto composto da 10.020 madonne 
 pixelate elaborate a partire da un dipinto di Masaccio e Masolino: la Sant’Anna Metterza del 1424. 
@@ -16,7 +16,7 @@ digitale.
 Il nostro scopo è quello di costruire insieme alla community (Holy Club) un progetto di Crypto Art che abbia un fine, oltre che 
 artistico ed economico, anche sociale e filosofico.
 
-## MANIFESTO
+## 2. MANIFESTO
 [CryptoMADONNE's Manifesto](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Manifesto)
 
 _Crediamo nell’Arte come mezzo, come simbolo e come valore._
@@ -50,7 +50,7 @@ _Crediamo nella Donna, in tutto ciò che è ed in tutto quello che gli è proibi
 
 _Crediamo nella Donna e vogliamo contribuire a cambiare attraverso l’arte la sua narrativa._
 
-## L’ARTISTA
+## 3. L’ARTISTA
 
 Beatrice Vigoni nasce a Monza il 17 Agosto 1992, giorno dedicato alla celebrazione della santa portoghese Beatrice de Silva. 
 Fin dalla tenera età riceve dai genitori un’educazione di tipo
@@ -77,18 +77,18 @@ A partire da una riflessione sul proprio rapporto con il femminile e i modelli c
 attraverso una personale rilettura degli spunti concettuali della 
 pittura masaccesca, a sviluppare il progetto CryptoMADONNE HolyClub.
 
-## HOLY CLUB 
+## 4. HOLY CLUB 
 
 L’Holy Club, come tutti i club, è composto da più entità di diverso tipo. Quali esse siano ad oggi non vi è dato saperlo, non siate 
 presuntuosi.
 
-## PANORAMA GENERALE SULLA CRYPTOART:
+## 5. PANORAMA GENERALE SULLA CRYPTOART:
 
-### 1 - LA CRYPTO ART
+### - LA CRYPTO ART
 
 La Crypto Art (definita anche NFT Art o Arte crittografica) è un movimento artistico nato negli Stati Uniti tra la metà e la fine del 2010 attorno alla tecnologia blockchain e vede la partecipazione di artisti che, in modalità indipendente e senza gerarchie, realizzano opere digitali su una blockchain. L’esigenza fondamentale che ha dato origine al movimento è stata quella di conferire ad un’immagine virtuale la dignità di un’Opera d’Arte che, tramite smart contract, viene resa unica, eterna e collezionabile. Le opere d’arte sono quindi distribuite e alienabili sfruttando la tecnologia blockchain e la rete peer-to-peer IPFS (Inter Planetary File System). In ultima analisi, pur non sussistendo una definizione univoca, per Crypto Art può intendersi l’Arte digitale, sia essa nativa o digitale, purché sia legata alla tecnologia blockchain.
 
-### 2 - NFT E ASSET REALI
+### - NFT E ASSET REALI
 
 I dati economici relativi al mercato dell’Arte certificano che, negli ultimi anni, l’interesse nei confronti della Crypto Art è cresciuto in maniera esponenziale. Nel primo semestre del 2020 sono state vendute opere NFT  per 12,1 milioni di euro mentre, secondo una ricerca 
 svolta dal gruppo di analisi crittografiche Chainalysis, dall’inizio del 2021 al 15 dicembre dello stesso anno sono stati versati nei 
@@ -109,7 +109,7 @@ incontrovertibile ponendo a tutti gli effetti un argine al fenomeno della contra
 Nuovi equilibri si vanno quindi profilando tra fisico e virtuale anche per quanto riguarda le dinamiche di valorizzazione ed esposizione 
 delle opere d’Arte sempre più al confine del phygital. Gli asset digitali iniziano, sempre più frequentemente, a comporre collezioni e patrimoni d’Arte di privati, imprese ed enti pubblici. Gli artisti e i collezionisti di opere d’Arte fisiche, infatti, si stanno approcciando al mondo digitale e al mercato della Crypto Art, e viceversa, le opere degli artisti provenienti dal mondo della Crypto Art iniziano a essere esposte nei musei e ad essere battute alle aste delle più prestigiose gallerie d’Arte internazionali.
 
-### 3 - NFT ART E COMMUNITY di CRYPTOMADONNE HOLYCLUB
+###  - NFT ART E COMMUNITY di CRYPTOMADONNE HOLYCLUB
 
 Prima ancora di andare a illustrare i caratteri di originalità che contraddistinguono la collezione **CryptoMADONNE**, è bene illustrare i motivi per cui l’artista ha scelto il mondo della NFT Art per esprimere la sua creatività.
 
@@ -126,12 +126,13 @@ formulare in totale autonomia nuove idee, concetti e modi di interpretare e inte
 
 D’altro canto, i creatori delle opere, si impegnano a cercare di far fruttare gli investimenti fatti su di loro di modo che la community possa guadagnare dai suoi investimenti. In conclusione possiamo affermare che, il rapporto che lega artisti e la community nella Crypto Art, coinvolge numerosi aspetti quali il senso di identità, l’economia e soprattutto la fiducia reciproca senza la quale i progetti non potrebbero mai decollare.
 
-## NFTS: 
-### 1 - IL MASACCIO COME ISPIRATORE DEL PROGETTO CRYPTOMADONNE
+## 6. NFT: 
+
+### - IL MASACCIO COME ISPIRATORE DEL PROGETTO CRYPTOMADONNE
 
 Il punto di partenza della riflessione artistica che ha portato alla realizzazione del progetto CryptoMADONNE è riconducibile alla celebre Opera del Masaccio: Madonna col Bambino e sant’Anna (nota come Sant’Anna Metterza). Il dipinto in questione è stato realizzato a quattro mani con Masolino da Panicale intorno al 1424/25 ed è oggi custodito agli Uffizi. Tale opera rappresenta pienamente i valori fondanti del progetto, ossia il superamento dei canoni artistici convenzionali nonché lo spirito di collaborazione fra artisti di generazioni e sensibilità diverse.
 
-### 2 - DALLA MADONNA DEL MASACCIO ALLE CRYPTOMADONNE 
+### - DALLA MADONNA DEL MASACCIO ALLE CRYPTOMADONNE 
 
 Alla luce di quanto scritto in relazione all’Opera del Masaccio, possiamo comprendere meglio quali siano state le istanze che più 
 hanno influenzato Beatrice nel contesto della ricerca che ha portato alla genesi delle **CryptoMADONNE**. A partire proprio dalla portata innovativa legata al senso di umanità, realtà e spazialità connesso all’Opera masaccesca, è stato  possibile dare il via alla riflessione che ha condotto l’artista a riconsiderare la figura della Madonna e liberarla dal ruolo di “mater dei” conferitole a livello teologico. 
@@ -151,7 +152,7 @@ Il senso di semplicità e l’equilibrio della composizione fanno da contraltare
 Se, adoperando le parole del Longhi, la Metterza definisce una nuova forma espressiva in grado di <<abbracciare la vita come pura significazione plastica>> e <<l’aspetto spirituale si fa qui solidità morale nel segno di un’accettazione profonda e risoluta del grave peso dell’esistenza>> è altresì vero che il progetto **CryptoMADONNE** è capace di abbracciare la vita come significazione dell’epoca digitale 
 contemporanea. L’aspetto storico si fa qui solidità interiore nel segno di un’accettazione profonda e risoluta della libertà dell’esistenza sotto qualsiasi forma sia essa di natura fisica, onirica, spirituale o digitale.
 
-## COLLECTIBLES “CRYPTOMADONNE”
+## 7. COLLECTIBLES CRYPTOMADONNE
 **CryptoMADONNE** si basa sul tema della condizione umana e sociale della Donna nel mondo e nella storia approfondendo la sua dimensione 
 esistenziale e i relativi costrutti sociali.
 
@@ -169,7 +170,8 @@ progetti collaterali di natura sociale e filantropica. La blockchain, che per su
 
 Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a partecipare attivamente a iniziative benefiche in quanto, parte dei ricavati della vendita, saranno devoluti ad Associazioni che si occupano della tutela della Donna o del restauro e della conservazione delle opere d’Arte contenute agli Uffizi. In questo modo community e i collectibles vengono ad essere infine due facce di una stessa medaglia rappresentante una nuova epoca per l’Arte e la percezione di essa nel mondo.
 
-## ROADMAP
+## 8. ROADMAP
+
 [CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
 
 1. CREAZIONE DELLA COLLEZIONE
@@ -204,7 +206,7 @@ beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subi
            un party conclusivo nel metaverso. Il 50% del ricavato 
            dell’asta sarà devoluto agli Uffizi.  
 
-## SUPPLY
+## 9. SUPPLY
 
 Il collectibles di **CryptoMADONNE** è costituito da 10.000 pezzi più 
 altri **20** da mettere all’asta che verranno rilasciati in 6 round 
@@ -236,7 +238,7 @@ esaurita questa trance di vendite verrà sbloccata un’altra piccola collezione
 
 **IL SESTO** e uiltimo DROP sarà costituito dalle **20 unità** sopra accennate, alcune delle quali, saranno il frutto della collaborazione con altri artisti. Il soggetto sarà infatti il medesimo ma prenderà anche le sembianze di divinità femminili provenienti da diverse culture e luoghi del mondo.
 
-## RARITA’
+## 10. RARITA’
 La collezione è stata suddivisa in 5 classi di rarità più una speciale dedicata all’asta.
 
 **FASCIA DI RARITÀ 1:** La prima fascia di rarità costituisce il **30% della collezione** (3.000 unità) ed è composta da **CryptoMADONNE** che hanno da 0 a 3 attributi contemporanei.
@@ -415,7 +417,7 @@ Saranno suddivisi in:
                           5.	carcerata
                           6.     vitiligine
 
-## SOGNI DA REALIZZARE 
+## 11.  SOGNI DA REALIZZARE 
 
 Come si evince dal progetto, siamo un Team di persone ambiziose e con una visione. Quale? La scoprirete man mano che si realizzerano i 
 nostri sogni. Nel frattempo possiamo dirVi cosa ci piacerebbe fare:
