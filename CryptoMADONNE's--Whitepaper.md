@@ -168,9 +168,9 @@ progetti collaterali di natura sociale e filantropica. La blockchain, che per su
 
 Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a partecipare attivamente a iniziative benefiche in quanto, parte dei ricavati della vendita, saranno devoluti ad Associazioni che si occupano della tutela della Donna o del restauro e della conservazione delle opere d’Arte contenute agli Uffizi. In questo modo community e i collectibles vengono ad essere infine due facce di una stessa medaglia rappresentante una nuova epoca per l’Arte e la percezione di essa nel mondo.
 
-## [CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
+[CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
 
-1. CREAZIONE DELLA COLLEZIONE 
+1. CREAZIONE DELLA COLLEZIONE
 
 
 2 . APERTURA WHITE LIST: **CryptoMadonne Holy Club** prevede un numero massimo di accesso alla whitelist di massimo 350 persone di cui: 100 
