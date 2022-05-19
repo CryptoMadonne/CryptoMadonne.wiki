@@ -109,7 +109,7 @@ incontrovertibile ponendo a tutti gli effetti un argine al fenomeno della contra
 Nuovi equilibri si vanno quindi profilando tra fisico e virtuale anche per quanto riguarda le dinamiche di valorizzazione ed esposizione 
 delle opere d’Arte sempre più al confine del phygital. Gli asset digitali iniziano, sempre più frequentemente, a comporre collezioni e patrimoni d’Arte di privati, imprese ed enti pubblici. Gli artisti e i collezionisti di opere d’Arte fisiche, infatti, si stanno approcciando al mondo digitale e al mercato della Crypto Art, e viceversa, le opere degli artisti provenienti dal mondo della Crypto Art iniziano a essere esposte nei musei e ad essere battute alle aste delle più prestigiose gallerie d’Arte internazionali.
 
-### 3 - NFT ART E COMMUNITY di CRYPTOMADONNE HOLUCLUB
+### 3 - NFT ART E COMMUNITY di CRYPTOMADONNE HOLYCLUB
 
 Prima ancora di andare a illustrare i caratteri di originalità che contraddistinguono la collezione **CryptoMADONNE**, è bene illustrare i motivi per cui l’artista ha scelto il mondo della NFT Art per esprimere la sua creatività.
 
