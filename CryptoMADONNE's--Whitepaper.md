@@ -431,7 +431,7 @@ attraverso un sistema di vincite e rewards, guadagnare cryptovaluta.
 • Creare un Token esclusivo che possa essere speso all’interno del 
 sistema artistico e culturale Nazionale.
 
-## CONCLUSIONI 
+## 12. CONCLUSIONI 
 **CryptoMADONNE** è un collectibles che ha come aspirazione principale quella di essere riconosciuto nel mondo dell’Arte Contemporanea e 
 nella Crypto Art per la sua profondità artistica, filosofica e sociale. 
 
