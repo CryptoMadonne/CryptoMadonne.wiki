@@ -1,1 +1,1 @@
-![CryptoMADONNE Banner](http://cryptomadonne.com/wp-content/uploads/2022/05/Logo-Homepage-sito-scaled.jpg)
+![CryptoMADONNE Banner](http://cryptomadonne.com/wp-content/uploads/2022/05/Logo-Homepage-sito-JPG-scaled.jpg)
