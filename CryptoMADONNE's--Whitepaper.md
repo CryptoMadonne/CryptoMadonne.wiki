@@ -207,7 +207,7 @@ beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subi
            dell’asta sarà devoluto agli Uffizi.  
 
 ## 9. SUPPLY
-https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply)
+[CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply)
 
 
 Il collectibles di **CryptoMADONNE** è costituito da 10.000 pezzi più 
