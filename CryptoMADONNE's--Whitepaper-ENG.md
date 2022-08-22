@@ -229,10 +229,10 @@ These CryptoMadonnas are the rarest of the collection.
 
 ## 11. DREAMS TO FULFILL
 
-* ** Expand the Holy Club!** : We know that in the beginning there were 12 disciples, but we believe in extended families.
+* **Expand the Holy Club!** : We know that in the beginning there were 12 disciples, but we believe in extended families.
 
-* ** A play-to-learn type of game! :** Thanks to this game it will be possible, through winnings and rewards, to earn CryptoMADONNAs.
+* **A play-to-learn type of game!** : Thanks to this game it will be possible, through winnings and rewards, to earn CryptoMADONNAs.**
 
-* ** Create an exclusive Token! :** The following token will be usable as currency to access museums and art exhibitions, and more generally usable in the Italian cultural art world.
+* **Create an exclusive Token!** : The following token will be usable as currency to access museums and art exhibitions, and more generally usable in the Italian cultural art world.
 
 We are a team of ambitious people with many dreams, these are just a few, but over time we will tell you the others!
