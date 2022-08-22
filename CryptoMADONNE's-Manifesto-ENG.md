@@ -1,0 +1,1 @@
+![CryptoMadonne Manifesto eng](https://cryptomadonne.com/wp-content/uploads/2022/07/MANIFESTO-ing-1397-px.png)
