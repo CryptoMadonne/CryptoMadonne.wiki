@@ -1,1 +1,1 @@
-![CryptoMADONNE Manifesto](http://cryptomadonne.com/wp-content/uploads/2022/05/EDICOLA-VOTIVA-sito-ITA2.png)
+[Manifesto](https://cryptomadonne.com/wp-content/uploads/2022/07/MANIFESTO-ita-1308-px.png)
