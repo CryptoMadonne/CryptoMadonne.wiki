@@ -17,7 +17,7 @@ Il nostro scopo è quello di costruire insieme alla community (Holy Club) un pro
 artistico ed economico, anche sociale e filosofico.
 
 ## 2. MANIFESTO
-[CryptoMADONNE's Manifesto](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Manifesto)
+[CryptoMadonne's Manifesto](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Manifesto-ita)
 
 _Crediamo nell’Arte come mezzo, come simbolo e come valore._
 
@@ -172,7 +172,7 @@ Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a parte
 
 ## 8. ROADMAP
 
-[CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
+[CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap-ita)
 
 **1. CREAZIONE DELLA COLLEZIONE**
 
@@ -195,7 +195,7 @@ Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a parte
 * 2 - Evento esclusivo digitale: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party conclusivo nel metaverso. Il 50% del ricavato dell’asta sarà devoluto agli Uffizi.
 
 ## 9. SUPPLY
-[CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply)
+[CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply-ita)
 
 Il collectibles di CryptoMADONNE è costituito da 10.000 pezzi più altri 20 che saranno venduti all’asta. Verranno rilasciati in 5 round differenti ognuno dei quali sarà abbinato ad una fase della roadmap:
 
