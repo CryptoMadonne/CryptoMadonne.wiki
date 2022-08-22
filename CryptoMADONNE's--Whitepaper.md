@@ -174,250 +174,75 @@ Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a parte
 
 [CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
 
-1. CREAZIONE DELLA COLLEZIONE
+1. CREAZIONE DELLA COLLEZIONE 2 . APERTURA WHITE LIST: CryptoMadonne Holy Club prevede un numero di accesso alla whitelist di MASSIMO 350 persone di cui: 100 riservati allo Staff (che distribuirà meritocraticamente alle persone che, per prime, hanno creduto nel progetto attraverso supporto e investimenti), 250 posti saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale.
 
+3. EVENTO ESCLUSIVO: Una volta chiusa la fase di presale verrà creato un evento/party esclusivo al quale potranno avere accesso solo coloro che hanno comprato le CryptoMADONNE in whitelist.
 
-2. APERTURA WHITE LIST: **CryptoMadonne Holy Club** prevede un numero massimo di accesso alla whitelist di massimo 350 persone di cui: 100 
-riservati allo Staff (che distribuirà meritocraticamente alle persone che per prime hanno creduto nel progetto attraverso supporto e 
-investimenti), **250 posti** saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale. Ogni wallet potrà mintare max 3 CryptoMadonne.
+4. CREAZIONE DEL TEMPIO: Raggiunto il 10% delle vendite verrà sbloccato IL TEMPIO. IL TEMPIO è la galleria che ospiterà le opere della nostra factory di artisti nel metaverso.
 
+5. MIRACOLI DAL METAVERSO #1: Al raggiungimento del 30% delle vendite verrà devoluta una cifra pari a 50 Ethereum ad un istituto di beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subito abusi e 50 Ethereum ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
 
-3. EVENTO ESCLUSIVO: Una volta chiusa la fase di presale verrà creato un evento/party esclusivo al quale potranno avere accesso solo coloro che hanno comprato le **CryptoMADONNE** in White List.
+6. CREAZIONE DEL MERCHANDISING: Al raggiungimento del 60% delle vendite verrà sbloccato il merchandising: a tutti gli owners della community che hanno diffuso il verbo delle CryptoMADONNE verrà regalata una maglietta a tiratura limitata.
 
+7. MIRACOLI DAL METAVERSO #2: Al raggiungimento del 100 % delle vendite un’ulteriore donazione di 100 Ethereum verrà effettuata dal collettivo Holy Club: il 50% andrà ad un altro ente benefico a tutela delle donne e l’altro 50% ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
 
-4. MIRACOLI DAL METAVERSO: Al raggiungimento del **50% delle vendite** verrà devoluta una cifra - pari a 200.000€ - ad un istituto di 
-beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subito abusi.
+8. FASE FINALE: Una volta venduta tutta la collezione, l’artista pubblicherà altre 20 opere a tema che verranno messe all’asta e vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
 
+1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party. Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
 
-5. CREAZIONE DEL MERCHANDISING: Al raggiungimento del ** 60% delle vendite** verrà sbloccato il merchandisig: a tutti gli owners della community che hanno diffuso il verbo delle **CryptoMADONNE** verrà regalata una maglietta a tiratura limitata.
-
-
-6. CREAZIONE DEL TEMPIO: Raggiunto l’**80% delle vendite** verrà sbloccato IL TEMPIO.IL TEMPIO è la galleria che ospiterà le opere della nostra factory di artisti nel metaverso. Ulteriore donazione di 200.000€ ad un ente benefico a tutela delle donne.
-
-
-7. FASE FINALE: Una volta venduta tutta la collezione, l’artista pubblicherà altre **20 opere** a tema che verranno messe all’asta e vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
- 
-           1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno 
-           battute all’asta 10 opere. Conclusa l’asta ci sarà un party.
-           Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
-
-           2 - Evento esclusivo digitale: Evento esclusivo nel quale 
-           verranno battute all’asta 10 opere. Conclusa l’asta ci sarà     
-           un party conclusivo nel metaverso. Il 50% del ricavato 
-           dell’asta sarà devoluto agli Uffizi.  
+2 - Evento esclusivo digitale: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party conclusivo nel metaverso. Il 50% del ricavato dell’asta sarà devoluto agli Uffizi.
 
 ## 9. SUPPLY
 [CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply)
 
+Il collectibles di CryptoMADONNE è costituito da 10.000 pezzi più altri 20 che saranno venduti all’asta. Verranno rilasciati in 5 round differenti ognuno dei quali sarà abbinato ad una fase della roadmap:
 
-Il collectibles di **CryptoMADONNE** è costituito da 10.000 pezzi più 
-altri **20** da mettere all’asta che verranno rilasciati in 6 round 
-differenti ognuno dei quali sarà abbinato ad una fase della roadmap:
+**IL PRIMO DROP** sarà costituito da 1000 unità accessibili inizialmente solo tramite la Whitelist ad un prezzo agevolato. CryptoMadonne Holy Club prevede un numero massimo di accesso alla whitelist di 350 persone di cui: 100 accessi riservati allo Staff che saranno distribuiti a coloro che per primi hanno creduto nel progetto attraverso supporto e investimenti. I rimanenti 250 saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale.
 
+- Una volta esaurita questa trance di vendite verrà sbloccato IL TEMPIO, ovvero la galleria digitale, che ospiterà le opere della nostra factory di artisti nel metaverso.
 
-**IL PRIMO DROP** sarà costituito da **1000 unità** accessibili inizialmente solo tramite la Whitelist ad un prezzo agevolato.“CryptoMadonne Holy Club” prevede un numero massimo di accesso alla whitelist di 350 persone di cui: 100 accessi riservati allo Staff che saranno distribuiti a coloro che per primi hanno creduto nel progetto attraverso supporto e investimenti. I rimanenti 250 saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale. 
+**IL SECONDO DROP** sarà costituito da 2000 unità. Verrà rilasciato solo dopo aver esaurito la vendita delle prime 1000 opere e sarà aperta a tutto il mercato. Una volta esaurita la vendita di questa trance di NFT verrà devoluta una cifra pari a 100 Ethereum ad istituti a tutela delle donne e del patrimonio artistico.
 
+**IL TERZO DROP** sarà costituito da 3000 unità e verrà rilasciato solo dopo aver esaurito la vendita della fase precedente. Una volta esaurita questa trance di vendite verrà sbloccato il merchandising. A tutti gli owners della community che hanno diffuso il verbo delle CryptoMADONNE verrà regalata una maglietta a tiratura limitata.
 
-**IL SECONDO DROP** sarà costituito da **4000 unità**. Verrà rilasciato solo dopo aver esaurito la vendita delle prime 1000 opere. Una volta 
-esaurita la vendita di questa trance di NFT verrà devoluta una cifra pari a 200.000€ ad un istituto di beneficenza che si occupa della 
-tutela delle donne che hanno subito abusi e violenze.
+**IL QUARTO DROP** sarà costituito da 4000 unità e verrà rilasciato solo dopo aver esaurito la vendita della fase precedente. Inoltre verrà devoluta una cifra pari a 100 Ethereum ad istituti a tutela delle donne e del patrimonio artistico.
 
+- Una volta vendute tutte le 10.000 opere, verrà sbloccato il quinto drop: un’altra piccola collezione di CryptoMADONNE handmade che verrà successivamente battuta all’asta come da roadmap.
 
-**IL TERZO DROP** sarà costituito da **1000 unità** e verrà rilasciato solo dopo aver esaurito la vendita della fase precedente. Una volta 
-esaurita questa trance di vendite verrà sbloccato il merchandisig a tutti gli owners della community che hanno diffuso il verbo delle 
-CryptoMADONNE  a cui verrà regalata una maglietta a tiratura limitata.
-
-
-**IL QUARTO DROP** sarà costituito da **2000 unità** e verrà rilasciato solo dopo aver esaurito la vendita della fase precedente. Una volta 
-esaurita questa trance di vendite verrà sbloccato “IL TEMPIO”, ovvero la galleria digitale, che ospiterà le opere della nostra factory di 
-artisti nel metaverso. Inoltre verrà devoluta una cifra pari a 200.000€ ad un secondo istituto di beneficenza che si occupa della 
-tutela delle donne vittime di abusi e violenze.
-
-
-**IL QUINTO DROP** sarà costituito da **2000 unità** e verrà rilasciato solo dopo aver esaurito la vendita della fase precedente. Una volta 
-esaurita questa trance di vendite verrà sbloccata un’altra piccola collezione di CryptoMADONNE  handmade che verrà successivamente battuta all’asta come da roadmap.
-
-
-**IL SESTO** e uiltimo DROP sarà costituito dalle **20 unità** sopra accennate, alcune delle quali, saranno il frutto della collaborazione con altri artisti. Il soggetto sarà infatti il medesimo ma prenderà anche le sembianze di divinità femminili provenienti da diverse culture e luoghi del mondo.
+**IL QUINTO e ultimo DROP** sarà costituito dalle 20 unità sopra accennate, alcune delle quali saranno il frutto della collaborazione con altri artisti. Il soggetto sarà infatti il medesimo ma prenderà anche le sembianze di divinità femminili provenienti da diverse culture e luoghi del mondo.
 
 ## 10. RARITA’
-La collezione è stata suddivisa in 5 classi di rarità più una speciale dedicata all’asta.
+La collezione è stata suddivisa in 5 classi di rarità, più una segreta che sarà svelata all’asta finale.
 
-**FASCIA DI RARITÀ 1:** La prima fascia di rarità costituisce il **30% della collezione** (3.000 unità) ed è composta da **CryptoMADONNE** che hanno da 0 a 3 attributi contemporanei.
-Gli attributi presenti in questa fascia sono: 
+**FASCIA DI RARITÀ 1: COMMON - GENERATIVE** La prima fascia di rarità costituisce il 30% della collezione (3.000 unità) ed è composta da CryptoMADONNE che hanno da 2 a 5 attributi contemporanei.
 
-•	Background: 12 colori 
-•	Aureola: 8 colori 
-•	Velo: 12 colori 
-•	Capelli: 12 colori 
-•	Pelle: caucasica 
-•	Veste: 12 colori 
-•	Viso: 10 colori 
-•	Orecchini: 
-                 1.	Tondi: 8 colori/ 4 vuoti
-                 2.	Croce: 6 colori
-                 3.	Piramide: 6 colori
-                 4.	Quadrati: 9 colori
-                 5.	Teschio: 1
-•	Collana: 
-                 1.	Rosario: 8 colori
-                 2.	Teschio: 1 
-                 3.	Girocollo doppia: 7 colori 
-	           4.   Fascia: 4 colori 
-•	Cuffie: 
-                 1.	7 colori 
-                 2.	4 tipologie 
-•	Occhiali: 6 tipologie diverse 
-•	Oculus: 2 colori 
-•	Occhiali 3d: 3 colori 
-•	Chewing gum: 1 tipologia
-•	Lacrima: 2 colori 
-•	Aurea: 2 colori 
-•	Cornici: 6 colori 
-•	Sfondi particolari: 6
+Questa fascia avrà la particolarità di avere 2 attributi base che sono: il tono della pelle e il velo.
 
+**FASCIA DI RARITÀ 2: COMMON - SEMIGENERATIVE** La seconda fascia di rarità costituisce il 25% della collezione (2.500 unità) ed è composta da CryptoMADONNE che hanno da 6 attributi contemporanei: 5 variabili + 1 attributo BASE caratteristico della Fascia 2.
 
-**FASCIA DI RARITÀ 2:** La seconda fascia di rarità costituisce il 25% della collezione (2500 unità) ed è composta da CryptoMADONNE che hanno da 1 a 4 attributi contemporanei. 
-I nuovi attributi presenti in questa fascia sono: 
-1) Orecchio 
-2) Viene tolto il Velo e compare l’attributo: Capelli Lunghi 
+In questa fascia viene tolto il velo e compaiono i capelli lunghi. Viene aggiunto un nuovo attributo comune a tutte le 2.500 unità:
 
-•	Background: 12 colori 
-•	Aureola: 8 colori 
-•	Capelli Lunghi: 12 colori 
-•	Pelle: caucasica
-•	Veste: 12 colori 
-•	Viso: 10 colori 
-•	Orecchini: 
-                 1.	Tondi: 8 colori/ 4 vuoti
-                 2.	Croce: 6 colori
-                 3.	Piramide: 6 colori
-                 4.	Quadrati: 9 colori
-•	Teschio: 1
-•	Collana: 
-                 1.	Rosario: 8 colori
-                 2.	Teschio: 1 
-                 3.	Girocollo doppia: 7 colori 
-•	Fascia: 4 colori 
-•	Cuffie: 
-                 1.	7 colori 
-                 2.	4 tipologie 
-•	Occhiali: 6 tipologie diverse 
-•	Oculus: 2 colori 
-•	Occhiali 3d: 3 colori 
-•	Chewing gum: 1 tipologia
-•	Lacrima: 2 colori 
-•	Aurea: 2 colori 
-•	Cornici: 6 colori 
-•	Sfondi particolari: 6
+* Attributo BASE: Orecchio
 
+**FASCIA DI RARITÀ 3: RARE - GENERATIVE** La terza fascia di rarità costituisce il 20% della collezione (2.000 unità di cui: 1.000 col velo e 1.000 senza velo) ed è composta da CryptoMADONNE che hanno 7 attributi contemporanei.
 
-**FASCIA DI RARITÀ 3:** La terza fascia di rarità costituisce il **20% della collezione** (2000 unità di cui: 1000 col velo e 1000 senza velo) ed è composta da **CryptoMADONNE** che hanno da 5 attributi contemporanei. 
-I nuovi attributi presenti in questa fascia sono: 
-1) Balaklava
-2) Maschera occhi
-2) Tabacchi
-3) Occhiali 3D
-4) Nuovi Sfondi Particolari
+Compaiono nuovi attributi non presenti nelle fasce precedenti.
 
-•	Background: 12 colori 
-•	Aureola: 8 colori 
-•	Capelli lunghi: 12 colori 
-•	Pelle: caucasica 
-•	Veste: 12 colori 
-•	Viso: 10 colori 
-•	Orecchini: 
-                 1.	Tondi: 8 colori/ 4 vuoti
-                 2.	Croce: 6 colori
-                 3.	Piramide: 6 colori 
-                 4.	Quadrati: 9 colori
-                 5.	Teschio: 1 
-•	Collana:
-                 1.	Rosario: 8 colori  
-                 2.	Teschio: 1 
-                 3.	Girocollo doppia: 7 colori 
-                 4.	Fascia: 4 colori
-•	Cuffie: 
-                 1.	8 colori
-                 2.	4 tipologie diverse 
-•	Occhiali: 6 tipologie diverse 
-•	Oculus: 2 colori 
-•	Occhiali 3d: 3 colori 
-•	Chewing Gum: 1 
-•	Lacrima: 2 colori 
-•	Aurea: 2 colori 
-•	Cornici: 6 colori 
-•	Balaklava full face: 3 colori 
-•	Balaklava full face + croce: 3 colori 
-•	Balaklava con bocca: 3 colori 
-•	Balaklava con bocca + croce: 3 colori 
-•	Tabacchi: 4 tipologie 
-•	Occhiali 3d: 3 colori 
-•	Sfondi particolari: 6
-•	Nuovi sfondi particolari: 7
+**FASCIA DI RARITÀ 4: SUPER RARE - HANDMADE** La quarta fascia di rarità costituisce il 15% della collezione (1.500 unità) ed è composta da CryptoMADONNE monocromatiche fatte a mano senza caratteristica di attributi contemporanei.
 
-**FASCIA DI RARITÀ 4:** La quarta fascia di rarità costituisce il **15% **
-**della collezione** (1500 unità) ed è composta da **CryptoMADONNE** 
-monocromatiche fatte a mano. 
-Gli attributi presenti in questa fascia sono:
-1) Gote
-2) Collana velo
-3) Collana senza velo 
-4) Mascherina bocca 
+Gli attributi distintivi di questa fascia sono i 5 colori e le 3 tipologie di CryptoMADONNE: velo / senza velo / senza volto.
 
-Saranno suddivisi in:
+I 5 colori sono:
 
-5 colori e 3 tipologie: velo / senza velo / senza volto 
+* Azzurro 
+* Blu 
+* Verde Acqua 
+* Fucsia 
+* Oro
 
-•	Background: 1 colore 
-•	Aureola: 2 colori 
-•	Velo: 1 colore 
-•	Capelli: 1 colore 
-•	Pelle: Tono in base al colore di riferimento 
-•	Veste: 1 colore 
-•	Viso: 1 colore 
-•	Orecchini: 1 colore 
-•	Rosario: 1 colore 
-•	Collana velo: 1 colore per tipo 
-•	Collana senza velo: 1 colore per tipo 
-•	Occhiali: 3 tipolige 
-•	Oculus: 1 colore 
-•	Mascherina bocca: 1 colore per tipo 
-•	Tabacchi: 4 tipologie 
-•	Orecchio 
-•	Gote
+**FASCIA DI RARITÀ 5: ULTRA RARE - HANDMADE** La quinta fascia di rarità costituisce il 10% della collezione (1.000 unità) ed è composta da CryptoMADONNE fatte a mano a carattere multietnico e multi gender.
 
-**FASCIA DI RARITÀ 5:** La quinta fascia di rarità costituisce il **10% **
-**della collezione** (1000 unità) ed è composta da **CryptoMADONNE** fatte a mano a carattere multi etnico e con diversi gender, sono Super Rare e divise in 14 tipologie:
-
-- Etnia: Africana, Asiatica, Mediorientale, Caucasica, Velo / No   velo
-
-- Costume - avranno come tratti distintivi gli indumenti tipici e sono così divisi:
-                          1.	Africana 
-                          ◦	velo/no velo
-                          ◦	costume: tribale o turbante
-                          ◦	religione: musulmana con burqa o shaila
-                          2.	Asiatica
-                          •	velo/no velo
-                          •	costume: ninja
-                          •	religione: musulmana con burqa o shaila
-                          3.	Mediorientale 
-                          ◦	velo/no velo
-                          ◦	costume: Hindi
-                          ◦	religione: musulmana con burqa o shaila
-
-- Gender - avrà come tratto distintivo la presenza della Freedom Flag e del Cuore sullo sfondo e sarà presente nelle categorie:
-                          1.	Caucasica: con velo / no velo
-                          2.	Nuda: Africana, Asiatica, Mediorientale
-                          3.	Senza volto
-
-- Salute: 
-                          1.	malata
-                          2.	addolorata
-                          3.	albina
-                          4.	con acne
-                          5.	carcerata
-                          6.     vitiligine
+Queste CryptoMADONNE sono le più rare dell’intera collezione.
 
 ## 11.  SOGNI DA REALIZZARE 
 
@@ -434,15 +259,12 @@ attraverso un sistema di vincite e rewards, guadagnare cryptovaluta.
 sistema artistico e culturale Nazionale.
 
 ## 12. CONCLUSIONI 
-**CryptoMADONNE** è un collectibles che ha come aspirazione principale quella di essere riconosciuto nel mondo dell’Arte Contemporanea e 
-nella Crypto Art per la sua profondità artistica, filosofica e sociale. 
+Come si evince dal progetto, siamo un Team di persone ambiziose e con una visione. Quale? La scoprirete man mano che si realizzeranno i nostri sogni.
 
-Le 10.020 opere che costituiscono il progetto rappresentano tutte le sfaccettature archetipiche del femminile contemporaneo. 
-Il sacro ed il profano si confondono e si intrecciano portando un  messaggio di uguaglianza, tolleranza e multietnicità tipica del 
-mondo digitale globalizzato nel quale è possibile abbattere le 
-barriere  storico/geografiche che hanno condizionato in maniera 
-fortemente negativa la storia. 
+Nel frattempo possiamo dirvi cosa ci piacerebbe fare:
 
-Crediamo che il nostro progetto possa contribuire a portare nel mondo digitale, così come in quello fisico, una sferzata di sana irriverenza verso gli schemi di pensiero decadenti e dogmatici del passato senza mai scadere nella volgarità o nella dissacrazione. 
+* • Espandere l’Holy Club: i discepoli erano 12, si sa, ma crediamo nelle famiglie allargate.
 
-Il nostro intento è quello di suscitare nuove riflessioni rispetto al tema dell’essere umano e del Sacro nell’epoca digitale dei metaversi.
+* • Un gioco, definito Play to Learn, grazie al quale sarà possibile, attraverso un sistema di vincite e rewards, guadagnare cryptovaluta.
+
+* • Creare un Token esclusivo che possa essere speso all’interno del sistema artistico e culturale nazionale.
