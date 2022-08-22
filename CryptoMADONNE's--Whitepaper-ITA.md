@@ -251,11 +251,11 @@ Queste CryptoMADONNE sono le più rare dell’intera collezione.
 Come si evince dal progetto, siamo un Team di persone ambiziose e con una visione. Quale? La scoprirete man mano che si realizzerano i 
 nostri sogni. Nel frattempo possiamo dirVi cosa ci piacerebbe fare:
 
-• Espandere l’Holy Club: i discepoli erano 12, si sà, ma crediamo 
+• **Espandere l’Holy Club:** i discepoli erano 12, si sà, ma crediamo 
 nelle famiglie allargate.
 
-• Un gioco, definito Play to Learn, grazie al quale sarà possibile, 
+• **Un gioco, definito Play to Learn,** grazie al quale sarà possibile, 
 attraverso un sistema di vincite e rewards, guadagnare cryptovaluta. 
 
-• Creare un Token esclusivo che possa essere speso all’interno del 
+• **Creare un Token esclusivo** che possa essere speso all’interno del 
 sistema artistico e culturale Nazionale.
