@@ -174,23 +174,25 @@ Nel caso specifico di **CryptoMADONNE**, la nostra community si troverà a parte
 
 [CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap)
 
-1. CREAZIONE DELLA COLLEZIONE 2 . APERTURA WHITE LIST: CryptoMadonne Holy Club prevede un numero di accesso alla whitelist di MASSIMO 350 persone di cui: 100 riservati allo Staff (che distribuirà meritocraticamente alle persone che, per prime, hanno creduto nel progetto attraverso supporto e investimenti), 250 posti saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale.
+**1. CREAZIONE DELLA COLLEZIONE**
 
-3. EVENTO ESCLUSIVO: Una volta chiusa la fase di presale verrà creato un evento/party esclusivo al quale potranno avere accesso solo coloro che hanno comprato le CryptoMADONNE in whitelist.
+**2 . APERTURA WHITE LIST:** CryptoMadonne Holy Club prevede un numero di accesso alla whitelist di MASSIMO 350 persone di cui: 100 riservati allo Staff (che distribuirà meritocraticamente alle persone che, per prime, hanno creduto nel progetto attraverso supporto e investimenti), 250 posti saranno assegnati in modo automatico sul nostro server Discord in seguito al raggiungimento di alcuni requisiti specificati all’interno del canale.
 
-4. CREAZIONE DEL TEMPIO: Raggiunto il 10% delle vendite verrà sbloccato IL TEMPIO. IL TEMPIO è la galleria che ospiterà le opere della nostra factory di artisti nel metaverso.
+**3. EVENTO ESCLUSIVO:** Una volta chiusa la fase di presale verrà creato un evento/party esclusivo al quale potranno avere accesso solo coloro che hanno comprato le CryptoMADONNE in whitelist.
 
-5. MIRACOLI DAL METAVERSO #1: Al raggiungimento del 30% delle vendite verrà devoluta una cifra pari a 50 Ethereum ad un istituto di beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subito abusi e 50 Ethereum ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
+**4. CREAZIONE DEL TEMPIO:** Raggiunto il 10% delle vendite verrà sbloccato IL TEMPIO. IL TEMPIO è la galleria che ospiterà le opere della nostra factory di artisti nel metaverso.
 
-6. CREAZIONE DEL MERCHANDISING: Al raggiungimento del 60% delle vendite verrà sbloccato il merchandising: a tutti gli owners della community che hanno diffuso il verbo delle CryptoMADONNE verrà regalata una maglietta a tiratura limitata.
+**5. MIRACOLI DAL METAVERSO #1:** Al raggiungimento del 30% delle vendite verrà devoluta una cifra pari a 50 Ethereum ad un istituto di beneficenza che si occupa della tutela e salvaguardia delle donne che hanno subito abusi e 50 Ethereum ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
 
-7. MIRACOLI DAL METAVERSO #2: Al raggiungimento del 100 % delle vendite un’ulteriore donazione di 100 Ethereum verrà effettuata dal collettivo Holy Club: il 50% andrà ad un altro ente benefico a tutela delle donne e l’altro 50% ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
+**6. CREAZIONE DEL MERCHANDISING:** Al raggiungimento del 60% delle vendite verrà sbloccato il merchandising: a tutti gli owners della community che hanno diffuso il verbo delle CryptoMADONNE verrà regalata una maglietta a tiratura limitata.
 
-8. FASE FINALE: Una volta venduta tutta la collezione, l’artista pubblicherà altre 20 opere a tema che verranno messe all’asta e vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
+**7. MIRACOLI DAL METAVERSO #2:** Al raggiungimento del 100 % delle vendite un’ulteriore donazione di 100 Ethereum verrà effettuata dal collettivo Holy Club: il 50% andrà ad un altro ente benefico a tutela delle donne e l’altro 50% ad associazioni che si occupano della conservazione e restauro dei beni artistici e culturali.
 
-1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party. Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
+**8. FASE FINALE:** Una volta venduta tutta la collezione, l’artista pubblicherà altre 20 opere a tema che verranno messe all’asta e vendute con supporto fisico tecnologico. Questa fase sarà divisa in due parti:
 
-2 - Evento esclusivo digitale: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party conclusivo nel metaverso. Il 50% del ricavato dell’asta sarà devoluto agli Uffizi.
+* 1 - Evento esclusivo fisico: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party. Il 50 % del ricavato dell’asta sarà devoluto agli Uffizi.
+
+* 2 - Evento esclusivo digitale: Evento esclusivo nel quale verranno battute all’asta 10 opere. Conclusa l’asta ci sarà un party conclusivo nel metaverso. Il 50% del ricavato dell’asta sarà devoluto agli Uffizi.
 
 ## 9. SUPPLY
 [CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply)
