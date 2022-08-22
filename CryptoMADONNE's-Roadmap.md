@@ -1,1 +1,2 @@
-![CryptoMADONNE-Roadmap-ITA](http://cryptomadonne.com/wp-content/uploads/2022/05/CryptoMADONNE-Roadmap-ITA.png)
+[Roadmap](https://cryptomadonne.com/wp-content/uploads/2022/07/roadmap-ITA-3082-px.png)
+![CryptoMadonne Roadmap](https://cryptomadonne.com/wp-content/uploads/2022/07/roadmap-ITA-3082-px.png)
