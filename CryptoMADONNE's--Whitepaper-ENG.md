@@ -12,6 +12,8 @@ Our goal is to build, together with the community (Holy Club), a Crypto Art proj
 
 ## 2. MANIFESTO
 
+[CryptoMADONNE's Manifesto](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Manifesto-ENG)
+
 _We believe in art as a means, a symbol, and a value._
 
 _We believe in free, transversal, and non-elitist art._
@@ -147,6 +149,7 @@ Due to these feature, collectibles have different rarity class and promote socia
 Thanks to CryptoMADONNE, our community will be part of charitable initiatives, as part of the proceeds of the sale will be donated to associations for the defence of women’s rights or to companies involved in the restoration of works of art in the Uffizi.
 
 ## 8. ROADMAP
+[CryptoMADONNE's Roadmap](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Roadmap-ENG)
 
 **1. CREATION OF THE COLLECTION**
 
@@ -175,6 +178,7 @@ artworks will be auctioned off. Half of the revenues from the auction will be do
 Half of the revenues from the auction will be donated to the Uffizi Galleries.
 
 ## 9. SUPPLY
+[CryptoMADONNE's Supply](https://github.com/CryptoMadonne/CryptoMadonne/wiki/CryptoMADONNE's-Supply-ENG)
 
 The CryptoMADONNE project consists of 10.020 different CryptoMADONNAs, they are released in five trances, each of which is linked to a phase of the road map.
 
