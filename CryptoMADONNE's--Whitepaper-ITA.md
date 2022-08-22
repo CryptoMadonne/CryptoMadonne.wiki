@@ -259,14 +259,3 @@ attraverso un sistema di vincite e rewards, guadagnare cryptovaluta.
 
 • Creare un Token esclusivo che possa essere speso all’interno del 
 sistema artistico e culturale Nazionale.
-
-## 12. CONCLUSIONI 
-Come si evince dal progetto, siamo un Team di persone ambiziose e con una visione. Quale? La scoprirete man mano che si realizzeranno i nostri sogni.
-
-Nel frattempo possiamo dirvi cosa ci piacerebbe fare:
-
-* • Espandere l’Holy Club: i discepoli erano 12, si sa, ma crediamo nelle famiglie allargate.
-
-* • Un gioco, definito Play to Learn, grazie al quale sarà possibile, attraverso un sistema di vincite e rewards, guadagnare cryptovaluta.
-
-* • Creare un Token esclusivo che possa essere speso all’interno del sistema artistico e culturale nazionale.
